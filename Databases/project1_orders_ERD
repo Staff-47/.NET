@@ -1,0 +1,10 @@
+// Orders ERD
+digraph {
+	Customer
+	Order
+	Product
+	OrderItem
+	Customer -> Order
+	Order -> OrderItem
+	Product -> OrderItem
+}

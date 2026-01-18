@@ -1,0 +1,13 @@
+
+use reviews_db;
+
+db.reviews.insertOne({
+  productId: 1,
+  userName: "Andrii",
+  rating: 5,
+  text: "Класний товар",
+  createdAt: new Date(),
+  comments: [
+    { user: "Admin", text: "Дякуємо!", date: new Date() }
+  ]
+});

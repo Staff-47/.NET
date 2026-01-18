@@ -1,0 +1,10 @@
+// Catalog ERD
+digraph {
+	Product
+	ProductDetail
+	Category
+	ProductCategory
+	Product -> ProductDetail
+	Product -> ProductCategory
+	Category -> ProductCategory
+}

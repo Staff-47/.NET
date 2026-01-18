@@ -1,0 +1,318 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Api\\Project.Api.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Api\\Project.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Api\\Project.Api.csproj",
+        "projectName": "Project.Api",
+        "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Api\\Project.Api.csproj",
+        "packagesPath": "C:\\Users\\lybki\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\╨│╨╛╤В╨╛╨▓╨╛ Happy Forest\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\lybki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Bll\\Project.Bll.csproj": {
+                "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Bll\\Project.Bll.csproj"
+              },
+              "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Dal\\Project.Dal.csproj": {
+                "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Dal\\Project.Dal.csproj"
+              },
+              "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj": {
+                "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Bll\\Project.Bll.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Bll\\Project.Bll.csproj",
+        "projectName": "Project.Bll",
+        "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Bll\\Project.Bll.csproj",
+        "packagesPath": "C:\\Users\\lybki\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Bll\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\╨│╨╛╤В╨╛╨▓╨╛ Happy Forest\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\lybki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Dal\\Project.Dal.csproj": {
+                "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Dal\\Project.Dal.csproj"
+              },
+              "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj": {
+                "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Dal\\Project.Dal.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Dal\\Project.Dal.csproj",
+        "projectName": "Project.Dal",
+        "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Dal\\Project.Dal.csproj",
+        "packagesPath": "C:\\Users\\lybki\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Dal\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\╨│╨╛╤В╨╛╨▓╨╛ Happy Forest\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\lybki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj": {
+                "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.35, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[5.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj",
+        "projectName": "Project.Domain",
+        "projectPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\Project.Domain.csproj",
+        "packagesPath": "C:\\Users\\lybki\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\lybki\\OneDrive\\Desktop\\Updated_Lab01_All_3Projects\\Project.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\╨│╨╛╤В╨╛╨▓╨╛ Happy Forest\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\lybki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

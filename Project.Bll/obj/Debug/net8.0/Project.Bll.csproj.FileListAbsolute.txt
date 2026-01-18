@@ -1,0 +1,17 @@
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\bin\Debug\net8.0\Project.Bll.deps.json
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\bin\Debug\net8.0\Project.Bll.dll
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\bin\Debug\net8.0\Project.Bll.pdb
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\bin\Debug\net8.0\Project.Dal.dll
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\bin\Debug\net8.0\Project.Domain.dll
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\bin\Debug\net8.0\Project.Domain.pdb
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\bin\Debug\net8.0\Project.Dal.pdb
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\Project.Bll.csproj.AssemblyReference.cache
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\Project.Bll.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\Project.Bll.AssemblyInfoInputs.cache
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\Project.Bll.AssemblyInfo.cs
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\Project.Bll.csproj.CoreCompileInputs.cache
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\Project..C2FDD450.Up2Date
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\Project.Bll.dll
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\refint\Project.Bll.dll
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\Project.Bll.pdb
+C:\Users\lybki\OneDrive\Desktop\Updated_Lab01_All_3Projects\Project.Bll\obj\Debug\net8.0\ref\Project.Bll.dll
